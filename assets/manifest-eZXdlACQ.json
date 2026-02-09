@@ -1,0 +1,19 @@
+
+{
+  "name": "إدارة برج الزهور",
+  "short_name": "برج الزهور",
+  "description": "نظام إدارة اتحاد ملاك برج الزهور المالي",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e3a8a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3667/3667232.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
